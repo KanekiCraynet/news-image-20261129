@@ -4,10 +4,11 @@
 //   mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 //
 // The image (drawn by draw_entry.py, Pillow + DejaVu fonts) sums up world
-// news of Sunday 29 November 2026: Spain's snap election, Taiwan's local
-// elections, Gulf tensions in Hormuz, Zelenskyy's warning of a Russian
-// attack on Ukraine's power grid, the school blast in Afghanistan, and
-// COP31 ending with no deal on fossil fuels.
+// news of Sunday 29 November 2026: 22 stories across 10 regions — Spain's
+// snap-election result, Taiwan's local elections, Gulf tensions in Hormuz,
+// Zelenskyy's warning of a Russian attack on Ukraine's power grid, the
+// school blast in Afghanistan, COP31 ending with no deal on fossil fuels,
+// and 12 briefs plus 4 footer items (see SOURCES.md).
 // Gate limits: PNG or JPEG, at most 1 MiB and 1024x1024 px. This file is
 // 1024x1024 PNG, well under 1 MiB. The check below prints any limit it
 // breaks.
